@@ -1,0 +1,11 @@
+rank,sensor,coefficient,direction
+1,sensor_59,0.73,Higher reading = more failures
+2,sensor_21,0.487,Higher reading = more failures
+3,sensor_64,0.452,Higher reading = more failures
+4,sensor_129,0.398,Higher reading = more failures
+5,sensor_132,-0.371,Higher reading = fewer failures
+6,sensor_75,0.357,Higher reading = more failures
+7,sensor_573,-0.348,Higher reading = fewer failures
+8,sensor_145,-0.335,Higher reading = fewer failures
+9,sensor_138,0.32,Higher reading = more failures
+10,sensor_164,-0.311,Higher reading = fewer failures

@@ -1,0 +1,9 @@
+metric,value
+Test ROC AUC,0.694
+Balanced accuracy,0.66
+Failures caught (recall),0.462
+Precision,0.188
+Test runs flagged,0.163
+Sensors at start,590.0
+Sensors after cleaning,272.0
+Sensors used by model,104.0
